@@ -1,0 +1,38 @@
+# GN AI — default config for training and inference
+
+project_name: "GN AI"
+
+# Data
+data:
+  exports_dir: "data/exports"
+  processed_dir: "data/processed"
+  train_file: "train.jsonl"
+  val_file: "val.jsonl"
+  val_ratio: 0.05          # last 5% of messages (by time) as validation
+  min_content_length: 1    # drop messages with content shorter than this after cleaning
+  max_context_messages: 5  # number of previous messages to use as context
+
+# Model
+model:
+  name: "gpt2"             # or "EleutherAI/gpt-neo-125M", "meta-llama/Llama-2-7b-hf", etc.
+  max_length: 256
+  use_lora: false          # set true to use PEFT LoRA (saves memory for large models)
+
+# Training
+training:
+  output_dir: "models/gn-ai-nepali-chatbot"
+  num_epochs: 3
+  per_device_train_batch_size: 8
+  per_device_eval_batch_size: 8
+  learning_rate: 5.0e-5
+  warmup_ratio: 0.1
+  logging_steps: 50
+  eval_steps: 500
+  save_steps: 500
+  save_total_limit: 2
+
+# Inference
+inference:
+  max_new_tokens: 128
+  temperature: 0.8
+  do_sample: true

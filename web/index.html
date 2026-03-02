@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GN AI — Nepali Chatbot</title>
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --surface: #1a1a20;
+      --border: #2d2d36;
+      --text: #e8e8ed;
+      --muted: #888;
+      --accent: #6366f1;
+      --accent-hover: #818cf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 1rem;
+    }
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+    .chat-box {
+      width: 100%;
+      max-width: 520px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 360px;
+    }
+    #messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .msg {
+      max-width: 85%;
+      padding: 0.6rem 0.9rem;
+      border-radius: 12px;
+      line-height: 1.4;
+      word-break: break-word;
+    }
+    .msg.user {
+      align-self: flex-end;
+      background: var(--accent);
+      color: #fff;
+    }
+    .msg.bot {
+      align-self: flex-start;
+      background: var(--border);
+      color: var(--text);
+    }
+    .msg.error {
+      align-self: stretch;
+      background: rgba(239, 68, 68, 0.2);
+      color: #fca5a5;
+    }
+    .input-row {
+      display: flex;
+      gap: 0.5rem;
+      padding: 0.75rem;
+      border-top: 1px solid var(--border);
+    }
+    #input {
+      flex: 1;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      padding: 0.6rem 0.9rem;
+      font-size: 1rem;
+      outline: none;
+    }
+    #input:focus {
+      border-color: var(--accent);
+    }
+    #send {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 0.6rem 1rem;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: 500;
+    }
+    #send:hover {
+      background: var(--accent-hover);
+    }
+    #send:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+    .settings {
+      max-width: 520px;
+      width: 100%;
+      margin-top: 1rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .settings label { margin-right: 0.5rem; }
+    .settings input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--text);
+      padding: 0.25rem 0.5rem;
+      width: 200px;
+    }
+  </style>
+</head>
+<body>
+  <h1>GN AI</h1>
+  <p class="sub">Nepali Chatbot</p>
+  <div class="chat-box">
+    <div id="messages"></div>
+    <div class="input-row">
+      <input type="text" id="input" placeholder="Type a message..." autocomplete="off">
+      <button type="button" id="send">Send</button>
+    </div>
+  </div>
+  <div class="settings">
+    <label>API URL:</label>
+    <input type="text" id="apiUrl" value="http://localhost:8000">
+  </div>
+
+  <script>
+    const messagesEl = document.getElementById('messages');
+    const inputEl = document.getElementById('input');
+    const sendBtn = document.getElementById('send');
+    const apiUrlEl = document.getElementById('apiUrl');
+
+    function apiUrl() {
+      return (apiUrlEl.value || 'http://localhost:8000').replace(/\/$/, '');
+    }
+
+    function addMessage(text, who, isError = false) {
+      const div = document.createElement('div');
+      div.className = 'msg ' + (isError ? 'error' : who);
+      div.textContent = text;
+      messagesEl.appendChild(div);
+      messagesEl.scrollTop = messagesEl.scrollHeight;
+    }
+
+    let history = [];
+
+    async function send() {
+      const message = inputEl.value.trim();
+      if (!message) return;
+      inputEl.value = '';
+      addMessage(message, 'user');
+      history.push(message);
+      sendBtn.disabled = true;
+      try {
+        const res = await fetch(apiUrl() + '/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message, history: history.slice(-10) }),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          addMessage(data.detail || 'Request failed', null, true);
+          return;
+        }
+        addMessage(data.reply || '', 'bot');
+      } catch (e) {
+        addMessage('Could not reach API. Is it running at ' + apiUrl() + '?', null, true);
+      } finally {
+        sendBtn.disabled = false;
+      }
+    }
+
+    sendBtn.addEventListener('click', send);
+    inputEl.addEventListener('keydown', (e) => { if (e.key === 'Enter') send(); });
+  </script>
+</body>
+</html>

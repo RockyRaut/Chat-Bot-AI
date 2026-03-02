@@ -1,0 +1,2630 @@
+{
+  "exportInfo": {
+    "guildId": "1317148651575050381",
+    "guildName": "GlobalNepali",
+    "channelId": "1317158436177444945",
+    "channelName": "\uD83D\uDCAD\u2502ramailo-kurakani",
+    "chunkNumber": 2776,
+    "messageCount": 100,
+    "exportTimestamp": "2026-02-27T04:48:37.6359938Z",
+    "oldestMessageTimestamp": "2025-02-19T20:21:44.57Z",
+    "newestMessageTimestamp": "2025-02-19T20:39:47.828Z"
+  },
+  "messages": [
+    {
+      "messageId": "1341867340102631538",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "Fk Bellingham \uD83E\uDD24",
+      "timestamp": "2025-02-19T20:21:44.57Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341865772708007967",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341867663114375169",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "real",
+      "timestamp": "2025-02-19T20:23:01.582Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341868322546778302",
+      "channelId": "1317158436177444945",
+      "authorId": "1310979983816261653",
+      "authorUsername": "c4nyx",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Sut",
+      "timestamp": "2025-02-19T20:25:38.803Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1304993880277651508"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341863743922896927",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341868427291398174",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "https://tenor.com/view/matritriil-madriddereal-gif-7956846996917229767",
+      "timestamp": "2025-02-19T20:26:03.776Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [
+        {
+          "type": "Gifv",
+          "url": "https://tenor.com/view/matritriil-madriddereal-gif-7956846996917229767",
+          "thumbnailUrl": "https://media.tenor.com/bmxmL79imMcAAAAe/matritriil-madriddereal.png",
+          "fields": []
+        }
+      ],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341868509059219619",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "Jamal Musiala also a cutie pie \u003C:shy_blushy_cursed:1326868757305626695\u003E \u003C:shy_blushy_cursed:1326868757305626695\u003E \uD83D\uDDE3\uFE0F \uD83D\uDDE3\uFE0F \uD83D\uDDE3\uFE0F",
+      "timestamp": "2025-02-19T20:26:23.271Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341868575836737650",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "That\u0027s all footballers I know k bye",
+      "timestamp": "2025-02-19T20:26:39.192Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341868587065016392",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "\u003C:emoji_4:1335015078885326858\u003E",
+      "timestamp": "2025-02-19T20:26:41.869Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341868754593775721",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Don\u0027t suck no history club\u0027s 64\u003C:KEK:1317182019146350712\u003E",
+      "timestamp": "2025-02-19T20:27:21.811Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1245743697191239704"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341865023156387952",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341868866120450200",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "C padh mula gayera",
+      "timestamp": "2025-02-19T20:27:48.401Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1310979983816261653"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341868322546778302",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341868958369972369",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "",
+      "timestamp": "2025-02-19T20:28:10.395Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "757330168753946725"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341867340102631538",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": [
+        {
+          "id": "1341717083100286986",
+          "name": "freaky_ggframes",
+          "format": "Png"
+        }
+      ]
+    },
+    {
+      "messageId": "1341868977600729129",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Wtf haha",
+      "timestamp": "2025-02-19T20:28:14.98Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341868984756338720",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "I assume Fere Fere was right",
+      "timestamp": "2025-02-19T20:28:16.686Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1245743697191239704"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341865171705925744",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869028586557520",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Fk Man city",
+      "timestamp": "2025-02-19T20:28:27.136Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341868958369972369",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869038124666972",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "https://tenor.com/view/bihar-student-student-bihar-board-aayein-bihari-gif-17853852788183681725",
+      "timestamp": "2025-02-19T20:28:29.41Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1317383746160164926"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [
+        {
+          "type": "Gifv",
+          "url": "https://tenor.com/view/bihar-student-student-bihar-board-aayein-bihari-gif-17853852788183681725",
+          "thumbnailUrl": "https://media.tenor.com/98WghF_OSr0AAAAe/bihar-student-student.png",
+          "fields": []
+        }
+      ],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341867663114375169",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869039957573754",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "\u003C:KEK:1317182019146350712\u003E",
+      "timestamp": "2025-02-19T20:28:29.847Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341869069082693663",
+      "channelId": "1317158436177444945",
+      "authorId": "1310979983816261653",
+      "authorUsername": "c4nyx",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "",
+      "timestamp": "2025-02-19T20:28:36.791Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1304993880277651508"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [
+        {
+          "id": "1341869069003128852",
+          "filename": "IMG_5443.jpg",
+          "url": "https://cdn.discordapp.com/attachments/1317158436177444945/1341869069003128852/IMG_5443.jpg?ex=69a1fe74\u0026is=69a0acf4\u0026hm=070af64b91536393f1c785ef886166537f252fe35eb321a6b67193a3a62ac454\u0026",
+          "proxyUrl": "https://media.discordapp.net/attachments/1317158436177444945/1341869069003128852/IMG_5443.jpg?ex=69a1fe74\u0026is=69a0acf4\u0026hm=070af64b91536393f1c785ef886166537f252fe35eb321a6b67193a3a62ac454\u0026",
+          "size": 8381,
+          "height": 350,
+          "width": 272,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341868866120450200",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869071028977836",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Nah bro",
+      "timestamp": "2025-02-19T20:28:37.255Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1304993880277651508"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869028586557520",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869084467527851",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Fk Madrid",
+      "timestamp": "2025-02-19T20:28:40.459Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341869116579119194",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Haha madrid",
+      "timestamp": "2025-02-19T20:28:48.115Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341869141367193621",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "https://tenor.com/view/jethalal-gif-993965658098898404",
+      "timestamp": "2025-02-19T20:28:54.025Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [
+        {
+          "type": "Gifv",
+          "url": "https://tenor.com/view/jethalal-gif-993965658098898404",
+          "thumbnailUrl": "https://media.tenor.com/DctGf_HsFeQAAAAe/jethalal.png",
+          "fields": []
+        }
+      ],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869029345722428",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869160476577876",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "aaiya lol",
+      "timestamp": "2025-02-19T20:28:58.581Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869116579119194",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869217275842610",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "raw bro",
+      "timestamp": "2025-02-19T20:29:12.123Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869038124666972",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869270627389552",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Nah bro \nFk Man city \nNo history club",
+      "timestamp": "2025-02-19T20:29:24.843Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "Kek_Pat",
+          "emoteId": "1317180917286047834",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869071028977836",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869297919852554",
+      "channelId": "1317158436177444945",
+      "authorId": "1327452016343126026",
+      "authorUsername": "baasudeva",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Kalki \uD83D\uDD49",
+      "authorIsBot": false,
+      "content": "\u003C:KEK:1317182019146350712\u003E \u003C:KEK:1317182019146350712\u003E",
+      "timestamp": "2025-02-19T20:29:31.35Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341869330492821516",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Darshan Kallu Dai",
+      "timestamp": "2025-02-19T20:29:39.116Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1327452016343126026"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869297919852554",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869342010380389",
+      "channelId": "1317158436177444945",
+      "authorId": "1327452016343126026",
+      "authorUsername": "baasudeva",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Kalki \uD83D\uDD49",
+      "authorIsBot": false,
+      "content": "What a timing",
+      "timestamp": "2025-02-19T20:29:41.862Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341869355918688268",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Gayera sutnu",
+      "timestamp": "2025-02-19T20:29:45.178Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341869359718600748",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Fk madrid",
+      "timestamp": "2025-02-19T20:29:46.084Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1317383746160164926"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869160476577876",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869377380941895",
+      "channelId": "1317158436177444945",
+      "authorId": "597451546481131539",
+      "authorUsername": "hadesbtw",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "tutturuu~",
+      "authorIsBot": false,
+      "content": "",
+      "timestamp": "2025-02-19T20:29:50.295Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": [
+        {
+          "id": "1328444317588521073",
+          "name": "duck twerk",
+          "format": "Apng"
+        }
+      ]
+    },
+    {
+      "messageId": "1341869409085690025",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "",
+      "timestamp": "2025-02-19T20:29:57.854Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "597451546481131539"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "KEKWait",
+          "emoteId": "1317181994324459550",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869377380941895",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": [
+        {
+          "id": "1330254454137553078",
+          "name": "cat bellydance",
+          "format": "Apng"
+        }
+      ]
+    },
+    {
+      "messageId": "1341869423283277886",
+      "channelId": "1317158436177444945",
+      "authorId": "1327452016343126026",
+      "authorUsername": "baasudeva",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Kalki \uD83D\uDD49",
+      "authorIsBot": false,
+      "content": "Bhagyamani bhayes bro. Hala Madrid \uD83E\uDD19\uD83D\uDE06\uD83D\uDE06",
+      "timestamp": "2025-02-19T20:30:01.239Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1304993880277651508"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869330492821516",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869477205118976",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "fk yeah",
+      "timestamp": "2025-02-19T20:30:14.095Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869359718600748",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869478715199569",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Vamosssss \nHala Madrid",
+      "timestamp": "2025-02-19T20:30:14.455Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1327452016343126026"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "\u2764\uFE0F",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869423283277886",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869491881115659",
+      "channelId": "1317158436177444945",
+      "authorId": "1327452016343126026",
+      "authorUsername": "baasudeva",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Kalki \uD83D\uDD49",
+      "authorIsBot": false,
+      "content": "City ko mojj hanirako cha j hoss \uD83E\uDD23\uD83E\uDD23",
+      "timestamp": "2025-02-19T20:30:17.594Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341869520876343378",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "https://tenor.com/view/sushichaeng-chips-eating-nom-crisps-gif-22496360",
+      "timestamp": "2025-02-19T20:30:24.507Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1317383746160164926"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [
+        {
+          "type": "Gifv",
+          "url": "https://tenor.com/view/sushichaeng-chips-eating-nom-crisps-gif-22496360",
+          "thumbnailUrl": "https://media.tenor.com/R8HTLDYkeBQAAAAe/sushichaeng-chips.png",
+          "fields": []
+        }
+      ],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869217275842610",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869531361972264",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Wassup Gu Ka Mole ?",
+      "timestamp": "2025-02-19T20:30:27.007Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1317383746160164926"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869477205118976",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869548105896058",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "\u003C:KEK:1317182019146350712\u003E",
+      "timestamp": "2025-02-19T20:30:30.999Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341869598617899141",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "i don\u0027t talk to fake fans",
+      "timestamp": "2025-02-19T20:30:43.042Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1304993880277651508"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869531361972264",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869617903177798",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Game herdai ho pukule ni?",
+      "timestamp": "2025-02-19T20:30:47.64Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869248611487784",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869655731736638",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "I can\u0027t see Madrid win",
+      "timestamp": "2025-02-19T20:30:56.659Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1304993880277651508"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "Kek_Pat",
+          "emoteId": "1317180917286047834",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869270627389552",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869719250272306",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Then ignore \u003C@456226577798135808\u003E \u003C:KEK:1317182019146350712\u003E",
+      "timestamp": "2025-02-19T20:31:11.803Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1317383746160164926",
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "Kek_Pat",
+          "emoteId": "1317180917286047834",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869598617899141",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869782496182292",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Aayein",
+      "timestamp": "2025-02-19T20:31:26.882Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1304993880277651508"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869719250272306",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869869196513343",
+      "channelId": "1317158436177444945",
+      "authorId": "1327452016343126026",
+      "authorUsername": "baasudeva",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Kalki \uD83D\uDD49",
+      "authorIsBot": false,
+      "content": "Lol 2-0 bachyo \uD83D\uDE06\uD83D\uDE06\uD83D\uDE06",
+      "timestamp": "2025-02-19T20:31:47.553Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341869882949763073",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "The jersey of Madrid can be stained with Blood and Sweat but never with Shame\uD83D\uDDE3\uFE0F",
+      "timestamp": "2025-02-19T20:31:50.832Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1245743697191239704"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869669090590780",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341869893535928401",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Ma ta 2014 dekhi hardcore Barca supporter ho yar",
+      "timestamp": "2025-02-19T20:31:53.356Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341869964524654663",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Filled with pedos",
+      "timestamp": "2025-02-19T20:32:10.281Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1304993880277651508"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869882949763073",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341870015095246969",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "G handinxa bhane Man City ko \n\n1st leg maa comeback haneko ahile ni hunt garxa hola Man city lie",
+      "timestamp": "2025-02-19T20:32:22.338Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1327452016343126026"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "KEK",
+          "emoteId": "1317182019146350712",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869869196513343",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341870025488863283",
+      "channelId": "1317158436177444945",
+      "authorId": "1327452016343126026",
+      "authorUsername": "baasudeva",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Kalki \uD83D\uDD49",
+      "authorIsBot": false,
+      "content": "Augero ko kateko herna majai aaune bhayo. That bastard \uD83D\uDE06\uD83D\uDE06\uD83D\uDE06\uD83D\uDE06\uD83D\uDE06",
+      "timestamp": "2025-02-19T20:32:24.816Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870094728429578",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Lol.\nFootball is business but I support RMA",
+      "timestamp": "2025-02-19T20:32:41.324Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "KEKWait",
+          "emoteId": "1317181994324459550",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341869964524654663",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341870121177845770",
+      "channelId": "1317158436177444945",
+      "authorId": "1310979983816261653",
+      "authorUsername": "c4nyx",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Halal mardid",
+      "timestamp": "2025-02-19T20:32:47.63Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870128089927743",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Tei bane Dai \u003C:KEK:1317182019146350712\u003E",
+      "timestamp": "2025-02-19T20:32:49.278Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1327452016343126026"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "Kek_Pat",
+          "emoteId": "1317180917286047834",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341870025488863283",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341870238534340660",
+      "channelId": "1317158436177444945",
+      "authorId": "1327452016343126026",
+      "authorUsername": "baasudeva",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Kalki \uD83D\uDD49",
+      "authorIsBot": false,
+      "content": "I\u0027m here for that only. Yo 2013 agadi huna parne chij thiyo Tara \u003C:KEKWait:1317181994324459550\u003E \u003C:KEK:1317182019146350712\u003E",
+      "timestamp": "2025-02-19T20:33:15.61Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870284302712872",
+      "channelId": "1317158436177444945",
+      "authorId": "1327452016343126026",
+      "authorUsername": "baasudeva",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Kalki \uD83D\uDD49",
+      "authorIsBot": false,
+      "content": "Omgggggg",
+      "timestamp": "2025-02-19T20:33:26.522Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870299653607605",
+      "channelId": "1317158436177444945",
+      "authorId": "1327452016343126026",
+      "authorUsername": "baasudeva",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Kalki \uD83D\uDD49",
+      "authorIsBot": false,
+      "content": "PS4 goal",
+      "timestamp": "2025-02-19T20:33:30.182Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870324274167873",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Don\u0027t cry man \uD83D\uDE2D \n\nBaseless points",
+      "timestamp": "2025-02-19T20:33:36.052Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1245743697191239704"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341870197107195934",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341870340325900310",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "omg mpapi",
+      "timestamp": "2025-02-19T20:33:39.879Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870343744131123",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "\uD83D\uDE03",
+      "timestamp": "2025-02-19T20:33:40.694Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870420302889000",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "Real \uD83D\uDE13",
+      "timestamp": "2025-02-19T20:33:58.947Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341868958369972369",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341870436404822097",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Don\u0027t cry here.\n\nI don\u0027t do Messi Vs Ronaldo.\nGo fuck yourself. \nGo find someone like you",
+      "timestamp": "2025-02-19T20:34:02.786Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1245743697191239704"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341870375318982718",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341870492193128569",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "k xa \u003C@456226577798135808\u003E \nlfc herdai ki city?",
+      "timestamp": "2025-02-19T20:34:16.087Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870568617807872",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "2-0\uD83D\uDE2D",
+      "timestamp": "2025-02-19T20:34:34.308Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870587123077161",
+      "channelId": "1317158436177444945",
+      "authorId": "1327452016343126026",
+      "authorUsername": "baasudeva",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Kalki \uD83D\uDD49",
+      "authorIsBot": false,
+      "content": "Things I love to see  \uD83E\uDD23\uD83E\uDD23\uD83D\uDE06\uD83D\uDE06",
+      "timestamp": "2025-02-19T20:34:38.72Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [
+        {
+          "id": "1341870586971820032",
+          "filename": "Snapchat-1158169148.mp4",
+          "url": "https://cdn.discordapp.com/attachments/1317158436177444945/1341870586971820032/Snapchat-1158169148.mp4?ex=69a1ffde\u0026is=69a0ae5e\u0026hm=bba2b622e87329e8ffa72b9818619ac89bebb7ac61516f47daa86a5ea29aa2b9\u0026",
+          "proxyUrl": "https://media.discordapp.net/attachments/1317158436177444945/1341870586971820032/Snapchat-1158169148.mp4?ex=69a1ffde\u0026is=69a0ae5e\u0026hm=bba2b622e87329e8ffa72b9818619ac89bebb7ac61516f47daa86a5ea29aa2b9\u0026",
+          "size": 606059,
+          "height": 1280,
+          "width": 720,
+          "contentType": "video/mp4"
+        }
+      ],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870590125932674",
+      "channelId": "1317158436177444945",
+      "authorId": "597451546481131539",
+      "authorUsername": "hadesbtw",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "tutturuu~",
+      "authorIsBot": false,
+      "content": "",
+      "timestamp": "2025-02-19T20:34:39.436Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": [
+        {
+          "id": "1328444317588521073",
+          "name": "duck twerk",
+          "format": "Apng"
+        }
+      ]
+    },
+    {
+      "messageId": "1341870662083678328",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Pep ko guu niskinxa aaba \uD83E\uDD23\uD83D\uDE06",
+      "timestamp": "2025-02-19T20:34:56.592Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870733407813732",
+      "channelId": "1317158436177444945",
+      "authorId": "597451546481131539",
+      "authorUsername": "hadesbtw",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "tutturuu~",
+      "authorIsBot": false,
+      "content": "Mbappe",
+      "timestamp": "2025-02-19T20:35:13.597Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "KEKWait",
+          "emoteId": "1317181994324459550",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870745076367463",
+      "channelId": "1317158436177444945",
+      "authorId": "597451546481131539",
+      "authorUsername": "hadesbtw",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "tutturuu~",
+      "authorIsBot": false,
+      "content": "\u003C:Sadge_pray:1322083775500521514\u003E",
+      "timestamp": "2025-02-19T20:35:16.379Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870827725127812",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "No",
+      "timestamp": "2025-02-19T20:35:36.084Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "597451546481131539"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "KEKWait",
+          "emoteId": "1317181994324459550",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341870733407813732",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341870838118486188",
+      "channelId": "1317158436177444945",
+      "authorId": "1327452016343126026",
+      "authorUsername": "baasudeva",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Kalki \uD83D\uDD49",
+      "authorIsBot": false,
+      "content": "Lul \uD83E\uDD23\uD83E\uDD23\uD83E\uDD23\uD83E\uDD23",
+      "timestamp": "2025-02-19T20:35:38.562Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [
+        {
+          "id": "1341870837644656781",
+          "filename": "Snapchat-42709655.mp4",
+          "url": "https://cdn.discordapp.com/attachments/1317158436177444945/1341870837644656781/Snapchat-42709655.mp4?ex=69a2001a\u0026is=69a0ae9a\u0026hm=b339d037d31300580b19caad0be7cc2ecf10429292340a481218195af2218078\u0026",
+          "proxyUrl": "https://media.discordapp.net/attachments/1317158436177444945/1341870837644656781/Snapchat-42709655.mp4?ex=69a2001a\u0026is=69a0ae9a\u0026hm=b339d037d31300580b19caad0be7cc2ecf10429292340a481218195af2218078\u0026",
+          "size": 4672344,
+          "height": 1280,
+          "width": 720,
+          "contentType": "video/mp4"
+        }
+      ],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870871098425504",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Dragging Ronald out of nowhere when we are talking about RMA, eh ?",
+      "timestamp": "2025-02-19T20:35:46.425Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1245743697191239704"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341870581922136114",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341870896419442698",
+      "channelId": "1317158436177444945",
+      "authorId": "597451546481131539",
+      "authorUsername": "hadesbtw",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "tutturuu~",
+      "authorIsBot": false,
+      "content": "wdym no\nHe just scored again",
+      "timestamp": "2025-02-19T20:35:52.462Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "757330168753946725"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "KEK",
+          "emoteId": "1317182019146350712",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341870827725127812",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341870931945193555",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "Oh",
+      "timestamp": "2025-02-19T20:36:00.932Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "597451546481131539"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341870896419442698",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341870933735903232",
+      "channelId": "1317158436177444945",
+      "authorId": "1327452016343126026",
+      "authorUsername": "baasudeva",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Kalki \uD83D\uDD49",
+      "authorIsBot": false,
+      "content": "3 goal khancha half agari what a tachle omg \uD83E\uDD23\uD83E\uDD23\uD83D\uDE06\uD83D\uDE06\uD83E\uDD19",
+      "timestamp": "2025-02-19T20:36:01.359Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870938857410681",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "\uD83D\uDE02",
+      "timestamp": "2025-02-19T20:36:02.58Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341870945819951160",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "City herdai yar\nLFC ta comeback hancha",
+      "timestamp": "2025-02-19T20:36:04.24Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1317383746160164926"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "KEK",
+          "emoteId": "1317182019146350712",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341870492193128569",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341870987297296414",
+      "channelId": "1317158436177444945",
+      "authorId": "597451546481131539",
+      "authorUsername": "hadesbtw",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "tutturuu~",
+      "authorIsBot": false,
+      "content": "Dumbass",
+      "timestamp": "2025-02-19T20:36:14.129Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "757330168753946725"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341870931945193555",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871008172347422",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "Fk Mbappe",
+      "timestamp": "2025-02-19T20:36:19.106Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "\u261D\uFE0F",
+          "count": 1,
+          "isAnimated": false
+        },
+        {
+          "emoteName": "pff",
+          "emoteId": "1317180884985839676",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341871025360605336",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "Not in the good way tho",
+      "timestamp": "2025-02-19T20:36:23.204Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "KEK",
+          "emoteId": "1317182019146350712",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341871031031169075",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "asencio migh be next big thing hai, we goo HOLY DAMI",
+      "timestamp": "2025-02-19T20:36:24.556Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341871034978009169",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "",
+      "timestamp": "2025-02-19T20:36:25.497Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": [
+        {
+          "id": "1267263892246233108",
+          "name": "saywha",
+          "format": "Png"
+        }
+      ]
+    },
+    {
+      "messageId": "1341871056155312238",
+      "channelId": "1317158436177444945",
+      "authorId": "1304993880277651508",
+      "authorUsername": "slisded",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "SthitaPrajna",
+      "authorIsBot": false,
+      "content": "Agureo maha gaffadi jatho",
+      "timestamp": "2025-02-19T20:36:30.546Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1327452016343126026"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341870933735903232",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871063306338404",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Fk mboobe",
+      "timestamp": "2025-02-19T20:36:32.251Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341871122089644103",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "tei ta yeso hereko down raixa lfc lol",
+      "timestamp": "2025-02-19T20:36:46.266Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341870945819951160",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871142251794452",
+      "channelId": "1317158436177444945",
+      "authorId": "597451546481131539",
+      "authorUsername": "hadesbtw",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "tutturuu~",
+      "authorIsBot": false,
+      "content": "fk boobe",
+      "timestamp": "2025-02-19T20:36:51.073Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "KEKWait",
+          "emoteId": "1317181994324459550",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871063306338404",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871159389454437",
+      "channelId": "1317158436177444945",
+      "authorId": "597451546481131539",
+      "authorUsername": "hadesbtw",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "tutturuu~",
+      "authorIsBot": false,
+      "content": "\uD83E\uDEE0",
+      "timestamp": "2025-02-19T20:36:55.159Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341871204151070851",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "no boobe slanders please \uD83D\uDE14",
+      "timestamp": "2025-02-19T20:37:05.831Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "597451546481131539"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871142251794452",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871224111894649",
+      "channelId": "1317158436177444945",
+      "authorId": "1327452016343126026",
+      "authorUsername": "baasudeva",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Kalki \uD83D\uDD49",
+      "authorIsBot": false,
+      "content": "Waiting for g*da katai \uD83D\uDE06\uD83D\uDE06",
+      "timestamp": "2025-02-19T20:37:10.59Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1304993880277651508"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871056155312238",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871271629160458",
+      "channelId": "1317158436177444945",
+      "authorId": "597451546481131539",
+      "authorUsername": "hadesbtw",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "tutturuu~",
+      "authorIsBot": false,
+      "content": "No i meant it in a lewd way",
+      "timestamp": "2025-02-19T20:37:21.919Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1317383746160164926"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "KEK",
+          "emoteId": "1317182019146350712",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871204151070851",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871326607970344",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "they done fouling my boy rodrygo \uD83D\uDE14",
+      "timestamp": "2025-02-19T20:37:35.027Z",
+      "editedTimestamp": "2025-02-19T20:37:42.068Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341871374662238299",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "You\u0027re too gay, it didn\u0027t come across that way \uD83D\uDE02\uD83D\uDE02",
+      "timestamp": "2025-02-19T20:37:46.484Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "597451546481131539"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "\uD83D\uDE2D",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871271629160458",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871376134443039",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Ramro khelyo villa le, half agadi ko 10mins\nAba team talk hancha Khatra slot le",
+      "timestamp": "2025-02-19T20:37:46.835Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1317383746160164926"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871122089644103",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871426889584650",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Yeah\u003C:LustfulDesire:1317180864559583252\u003E",
+      "timestamp": "2025-02-19T20:37:58.936Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "597451546481131539"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "KEK",
+          "emoteId": "1317182019146350712",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871142251794452",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871506094952509",
+      "channelId": "1317158436177444945",
+      "authorId": "597451546481131539",
+      "authorUsername": "hadesbtw",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "tutturuu~",
+      "authorIsBot": false,
+      "content": "bro might have been too gay to understand",
+      "timestamp": "2025-02-19T20:38:17.82Z",
+      "editedTimestamp": "2025-02-19T20:38:30.101Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "757330168753946725"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871374662238299",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871514793803888",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "Who\u0027s that again",
+      "timestamp": "2025-02-19T20:38:19.894Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1317383746160164926"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871326607970344",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871593869148323",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "watkins goal, dami thyo?",
+      "timestamp": "2025-02-19T20:38:38.747Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871376134443039",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871668032700457",
+      "channelId": "1317158436177444945",
+      "authorId": "757330168753946725",
+      "authorUsername": "noknoks",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "Noka",
+      "authorIsBot": false,
+      "content": "Goes both ways",
+      "timestamp": "2025-02-19T20:38:56.429Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "597451546481131539"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871506094952509",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871747951104001",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "Ahh, ani tyo 1st goal freekick thyo haina?",
+      "timestamp": "2025-02-19T20:39:15.483Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1317383746160164926"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871593869148323",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871777416085514",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "bengali looking guy, no 11",
+      "timestamp": "2025-02-19T20:39:22.508Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "757330168753946725"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [
+        {
+          "emoteName": "\uD83D\uDE02",
+          "count": 1,
+          "isAnimated": false
+        }
+      ],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871514793803888",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871807552028702",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "no idea yr",
+      "timestamp": "2025-02-19T20:39:29.693Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "456226577798135808"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871747951104001",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    },
+    {
+      "messageId": "1341871856696950845",
+      "channelId": "1317158436177444945",
+      "authorId": "1317383746160164926",
+      "authorUsername": "dec.dep",
+      "authorDiscriminator": "0000",
+      "authorGlobalName": "3i",
+      "authorIsBot": false,
+      "content": "ma uthey rma city ho",
+      "timestamp": "2025-02-19T20:39:41.41Z",
+      "isPinned": false,
+      "mentionedUserIds": [],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Default",
+      "stickers": []
+    },
+    {
+      "messageId": "1341871883615731795",
+      "channelId": "1317158436177444945",
+      "authorId": "456226577798135808",
+      "authorUsername": "Deleted User",
+      "authorDiscriminator": "0000",
+      "authorIsBot": false,
+      "content": "I know smn like that",
+      "timestamp": "2025-02-19T20:39:47.828Z",
+      "isPinned": false,
+      "mentionedUserIds": [
+        "1317383746160164926"
+      ],
+      "mentionedRoleIds": [],
+      "mentionedChannelIds": [],
+      "attachments": [],
+      "embeds": [],
+      "reactions": [],
+      "messageType": "Reply",
+      "reference": {
+        "messageId": "1341871777416085514",
+        "channelId": "1317158436177444945",
+        "guildId": "1317148651575050381"
+      },
+      "stickers": []
+    }
+  ]
+}

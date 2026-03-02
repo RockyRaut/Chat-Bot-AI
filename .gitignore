@@ -1,0 +1,28 @@
+# GN AI
+.env
+.env.local
+*.pyc
+__pycache__/
+.venv/
+venv/
+env/
+
+# Data & models
+data/processed/*.jsonl
+models/
+*.bin
+*.safetensors
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/

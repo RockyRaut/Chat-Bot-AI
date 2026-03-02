@@ -1,0 +1,22 @@
+# GN AI — Nepali Chatbot
+# Python 3.10+
+
+# Core ML
+torch>=2.0.0
+transformers>=4.36.0
+datasets>=2.16.0
+accelerate>=0.25.0
+
+# Training (optional LoRA)
+peft>=0.7.0
+
+# Data & config
+pyyaml>=6.0
+tqdm>=4.66.0
+
+# API
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Env
+python-dotenv>=1.0.0
